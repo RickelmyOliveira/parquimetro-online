@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1b3350, #24476b);
+    color: #fff;
+}
+
+h1, .intro {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.intro {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #c4c7cc;
+}
+
+.card {
+    max-width: 720px;
+    margin: 0 auto 24px;
+    padding: 32px;
+    background: #202226;
+    border: 1px solid #2f3238;
+    border-radius: 28px;
+}
+
+.card-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #5aa9d6;
+}
+
+.card-titulo {
+    margin: 8px 0 24px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Formulário */
+#calculadora {
+    display: flex;
+    gap: 12px;
+}
+
+#calculadora input {
+    flex: 1;
+    padding: 16px;
+    font-size: 16px;
+    color: #fff;
+    background: #2a2c31;
+    border: 1px solid #383b42;
+    border-radius: 16px;
+    outline: none;
+}
+
+#calculadora input::placeholder {
+    color: #8a8e96;
+}
+
+#calculadora input:focus {
+    border-color: #5aa9d6;
+}
+
+#calculadora button {
+    padding: 16px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #12202e;
+    background: #5aa9d6;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+#calculadora button:hover {
+    background: #74bde6;
+}
+
+#resultado {
+    margin: 20px 0 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #5aa9d6;
+}
+
+#resultado:empty {
+    display: none;
+}
+
+/* Tarifas */
+.tarifas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.tarifa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 24px 12px;
+    background: #2a2c31;
+    border: 1px solid #383b42;
+    border-radius: 20px;
+}
+
+.tarifa strong {
+    font-size: 20px;
+    color: #5aa9d6;
+}
+
+.tarifa span {
+    font-size: 16px;
+    color: #c4c7cc;
+}

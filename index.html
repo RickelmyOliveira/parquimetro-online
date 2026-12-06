@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Parquímetro</h1>
+    <p class="intro">Digite abaixo um valor para saber durante quanto tempo você pode usar o local.</p>
+
+    <main>
+        <section class="card">
+            <span class="card-label">Calculadora</span>
+            <h2 class="card-titulo">Valor para estacionar</h2>
+
+            <form id="calculadora" autocomplete="off">
+                <input type="number" id="valorDisponivel" placeholder="Digite um valor" step="0.01" min="0">
+                <button type="submit">Calcular tempo</button>
+            </form>
+
+            <p id="resultado"></p>
+        </section>
+
+        <section class="card">
+            <span class="card-label">Tarifas</span>
+            <h2 class="card-titulo">Valores disponíveis</h2>
+
+            <div class="tarifas">
+                <div class="tarifa">
+                    <strong>R$ 1,00</strong>
+                    <span>30 min</span>
+                </div>
+                <div class="tarifa">
+                    <strong>R$ 1,75</strong>
+                    <span>60 min</span>
+                </div>
+                <div class="tarifa">
+                    <strong>R$ 3,00</strong>
+                    <span>120 min</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
